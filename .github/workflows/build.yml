@@ -39,10 +39,14 @@ jobs:
             git apply ../0001-esb-nrf-fix.patch
           fi
 
-      - name: Fix Windows-style include in Keychron DFU header
+      - name: Apply fork fixes to Keychron DFU code
         run: |
+          # 1. Windows-style include path (breaks on Linux)
           sed -i 's|\.\.\\version\.h|../version.h|' zmk/app/src/dfu/tdfu_prv.h
           grep -n "version.h" zmk/app/src/dfu/tdfu_prv.h
+
+          # 2. Stub header that exists in the fork
+          printf '#pragma once\n#define APP_VERSION "0.1.0"\n\n' > zmk/app/version.h
 
       - run: west zephyr-export
 
