@@ -1,0 +1,11 @@
+manifest:
+  remotes:
+    - name: keychron
+      url-base: https://github.com/Keychron
+  projects:
+    - name: zmk
+      remote: keychron
+      revision: f44436b31033c81df6ab07e37178e6678d5aeace
+      import: app/west.yml
+  self:
+    path: config
