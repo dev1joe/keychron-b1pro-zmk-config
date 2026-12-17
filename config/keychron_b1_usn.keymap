@@ -370,25 +370,25 @@
 
         utils_layer {
             bindings = <
-&trans  &trans       &trans           &trans                  &trans        &trans  &trans  &trans    &trans         &trans     &trans     &trans  &trans  &trans
-&trans  &trans       &trans           &trans                  &trans        &trans  &trans  &trans    &trans         &trans     &trans     &trans  &trans  &trans
-&trans  &trans       &trans           &trans                  &trans        &trans  &trans  &kp HOME  &kp PAGE_DOWN  &kp PG_UP  &kp END    &trans  &trans  &trans
-&trans  &HML LWIN A  &HML LEFT_ALT S  &HMShiftL LEFT_SHIFT D  &HML LCTRL F  &trans  &trans  &kp LEFT  &kp DOWN       &kp UP     &kp RIGHT  &trans  &trans
-&trans  &kp LC(Z)    &kp LC(X)        &kp LC(C)               &kp LC(V)     &trans  &trans  &trans    &trans         &trans     &trans     &trans
-&trans  &trans       &trans           &trans                  &trans        &trans  &trans  &trans    &trans         &trans
+&trans  &trans       &trans           &trans                  &trans        &trans      &trans  &trans    &trans         &trans     &trans     &trans  &trans  &trans
+&trans  &trans       &trans           &trans                  &trans        &trans      &trans  &trans    &trans         &trans     &trans     &trans  &trans  &trans
+&trans  &trans       &trans           &trans                  &trans        &trans      &trans  &kp HOME  &kp PAGE_DOWN  &kp PG_UP  &kp END    &trans  &trans  &trans
+&trans  &HML LWIN A  &HML LEFT_ALT S  &HMShiftL LEFT_SHIFT D  &HML LCTRL F  &kp RETURN  &trans  &kp LEFT  &kp DOWN       &kp UP     &kp RIGHT  &trans  &trans
+&trans  &kp LC(Z)    &kp LC(X)        &kp LC(C)               &kp LC(V)     &trans      &trans  &trans    &trans         &trans     &trans     &trans
+&trans  &trans       &trans           &trans                  &trans        &trans      &trans  &trans    &trans         &trans
 &none   &none        &none            &none                   &none
             >;
         };
 
         numpad_layer {
             bindings = <
-&trans  &trans     &trans          &trans     &trans    &trans                &trans                 &trans           &trans           &trans           &trans           &trans  &trans  &trans
-&trans  &trans     &trans          &trans     &trans    &trans                &trans                 &trans           &trans           &trans           &trans           &trans  &trans  &trans
-&trans  &kp EQUAL  &kp UNDERSCORE  &kp MINUS  &kp PLUS  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &trans           &trans  &trans  &trans
-&trans  &trans     &trans          &trans     &kp RET   &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_NUMBER_0  &trans  &trans
-&trans  &trans     &trans          &trans     &trans    &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp PERIOD       &trans
-&trans  &trans     &trans          &trans     &trans    &trans                &trans                 &trans           &trans           &trans
-&trans  &trans     &trans          &trans     &trans
+&trans  &trans    &trans          &trans     &trans     &trans                &trans                 &trans           &trans           &trans           &trans           &trans  &trans  &trans
+&trans  &trans    &trans          &trans     &trans     &trans                &trans                 &trans           &trans           &trans           &trans           &trans  &trans  &trans
+&trans  &kp PLUS  &kp UNDERSCORE  &kp MINUS  &kp EQUAL  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &trans           &trans  &trans  &trans
+&trans  &trans    &trans          &trans     &trans     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_NUMBER_0  &trans  &trans
+&trans  &trans    &trans          &trans     &trans     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp PERIOD       &trans
+&trans  &trans    &trans          &trans     &trans     &trans                &trans                 &trans           &trans           &trans
+&trans  &trans    &trans          &trans     &trans
             >;
         };
 
