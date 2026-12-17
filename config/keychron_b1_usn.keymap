@@ -170,49 +170,49 @@
 
     ZMK_MACRO(bt_pair0,
 
-    bindings = <&bt BT_PAIR 0>;
+    bindings = <&bt 4 0>;
 
     )
     ZMK_MACRO(
 
     bt_pair1,
-    bindings = <&bt BT_PAIR 1>;
+    bindings = <&bt 4 1>;
 
     )
     ZMK_MACRO(
 
     bt_pair2,
-    bindings = <&bt BT_PAIR 2>;
+    bindings = <&bt 4 2>;
 
     )
     ZMK_MACRO(
 
     bt_pair3,
-    bindings = <&bt BT_PAIR 3>;
+    bindings = <&bt 4 3>;
 
     )
     ZMK_MACRO(
 
     bt_recon_0,
-    bindings = <&bt BT_SEL 0>;
+    bindings = <&bt 3 0>;
 
     )
     ZMK_MACRO(
 
     bt_recon_1,
-    bindings = <&bt BT_SEL 1>;
+    bindings = <&bt 3 1>;
 
     )
     ZMK_MACRO(
 
     bt_recon_2,
-    bindings = <&bt BT_SEL 2>;
+    bindings = <&bt 3 2>;
 
     )
     ZMK_MACRO(
 
     bt_recon_3,
-    bindings = <&bt BT_SEL 3>;
+    bindings = <&bt 3 3>;
 
     )
 
