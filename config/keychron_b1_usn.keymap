@@ -268,11 +268,11 @@
         quick-tap-ms = <150>;
     };
 
-    mlt: my_layer_tap {
+    SpcLT: SpcLT {
         compatible = "zmk,behavior-hold-tap";
-        label = "Layer/Tap";
+        label = "Space Bar Layer/Tap";
         #binding-cells = <2>;
-        flavor = "balanced";
+        flavor = "hold-preferred";
         tapping-term-ms = <200>;
         quick-tap-ms = <150>;
         bindings = <&mo>, <&kp>;
@@ -351,7 +351,7 @@
 &kp TAB                  &kp W            &kp L            &kp R                   &kp B          &kp Z      &kp SEMICOLON  &kp Q         &kp U                    &kp D             &kp J        &kp LBKT   &kp RBKT   &kp BSLH
 &BackWin LWIN BACKSPACE  &HML LEFT_WIN S  &HML LEFT_ALT H  &HMShiftL LEFT_SHIFT N  &HML LCTRL T   &kp COMMA  &kp PERIOD     &HMR RCTRL A  &HMShiftR RIGHT_SHIFT E  &HMR RIGHT_ALT O  &HMR RWIN I  &kp SQT    &kp RET
 &kp LEFT_SHIFT           &kp F            &kp M            &kp V                   &kp C          &kp SLASH  &kp G          &kp P         &kp X                    &kp K             &kp Y        &kp RSHFT
-&kp LCTRL                &kp LGUI         &mo 3            &mlt 2 SPACE            &kp RALT       &mo 1      &kp LEFT       &kp UP        &kp DOWN                 &kp RIGHT
+&kp LCTRL                &kp LGUI         &mo 3            &SpcLT 2 SPACE          &kp RALT       &mo 1      &kp LEFT       &kp UP        &kp DOWN                 &kp RIGHT
 &none                    &out OUT_BLE     &out OUT_24G     &out OUT_CHG            &out OUT_CHGD
             >;
         };
